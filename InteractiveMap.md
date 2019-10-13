@@ -13,29 +13,10 @@ https://jsfiddle.net/m0arnqzL/2/
 你可以通过 HTML 标签引入 css 和 js:
 
 ```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.5.1/dist/leaflet.css"><!--一定要先引用 leaflet 的 css-->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@thewakingsands/eorzea-interactive-map/dist/map.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.5.1/dist/leaflet.css">
 <script src="https://cdn.jsdelivr.net/npm/jquery@3.2.1/dist/jquery.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@thewakingsands/eorzea-interactive-map/dist/map.js"></script>
-```
-
-也可以使用包管理工具安装（npm 或 yarn）
-
-```bash
-npm install @thewakingsands/eorzea-interactive-map leaflet@1.2.11 jquery
-# 或
-yarn add @thewakingsands/eorzea-interactive-map leaflet@1.2.11 jquery
-```
-
-并在代码中引用：
-
-```javascript
-import 'leaflet/dist/leaflet.css'
-import * as $ from 'jquery'
-import '@thewakingsands/eorzea-interactive-map/dist/map.css'
-import '@thewakingsands/eorzea-interactive-map'
-
-window.$ = $
 ```
 
 在 DOM 中创建地图容器：
