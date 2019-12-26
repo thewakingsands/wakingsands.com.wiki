@@ -2,6 +2,16 @@
 
 交互地图目前提供了可嵌入网站使用的独立库，可接入类似 wiki 的浮动地图，提供给各攻略站参考使用。
 
+## 链接到我们
+
+你可以直接通过以下链接跳转到我们的网站上，提供独立的交互地图：
+
+```
+https://map.wakingsands.com/#f=mark&id={id}&x={x}&y={y}
+```
+
+其中 id 参数为 Map 表所对应的 id（请注意，并非 Territory 表），而 x 和 y 参数则对应想要标注的地点。
+
 ## 在线演示
 
 https://jsfiddle.net/m0arnqzL/2/
