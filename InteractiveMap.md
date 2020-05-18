@@ -88,3 +88,13 @@ setTimeout(() => {
   map.setView(map.mapToLatLng2D(x, y), 0) // 移动到视角中心；setView 参考 leaflet 用法即可
 }, 100)
 ```
+
+### 标记 3D 坐标
+
+你可能从游戏的 `Level` 表中获得了一些 3D 坐标。请拿到其中的 `X` 和 `Z` 作为平面地图的 X 坐标和 Y 坐标，然后：
+
+```javascript
+const [mapX, mapY] = map.toMapXY3D(levelX, levelZ)
+```
+
+取得地图 XY 坐标后正常标点即可。
