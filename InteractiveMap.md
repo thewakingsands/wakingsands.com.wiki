@@ -23,10 +23,10 @@ https://jsfiddle.net/m0arnqzL/2/
 你可以通过 HTML 标签引入 css 和 js:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.5.1/dist/leaflet.css"><!--一定要先引用 leaflet 的 css-->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@thewakingsands/eorzea-interactive-map/dist/map.css">
-<script src="https://cdn.jsdelivr.net/npm/jquery@3.2.1/dist/jquery.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@thewakingsands/eorzea-interactive-map/dist/map.js"></script>
+<link rel="stylesheet" href="https://code.bdstatic.com/npm/leaflet@1.5.1/dist/leaflet.css"><!--一定要先引用 leaflet 的 css-->
+<link rel="stylesheet" href="https://code.bdstatic.com/npm/@thewakingsands/eorzea-interactive-map/dist/map.css">
+<script src="https://code.bdstatic.com/npm/jquery@3.2.1/dist/jquery.min.js"></script>
+<script src="https://code.bdstatic.com/npm/@thewakingsands/eorzea-interactive-map/dist/map.js"></script>
 ```
 
 在 DOM 中创建地图容器：
