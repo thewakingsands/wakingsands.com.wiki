@@ -24,9 +24,9 @@ https://jsfiddle.net/m0arnqzL/2/
 
 ```html
 <link rel="stylesheet" href="https://code.bdstatic.com/npm/leaflet@1.5.1/dist/leaflet.css"><!--一定要先引用 leaflet 的 css-->
-<link rel="stylesheet" href="https://code.bdstatic.com/npm/@thewakingsands/eorzea-interactive-map/dist/map.css">
+<link rel="stylesheet" href="https://code.bdstatic.com/npm/@thewakingsands/eorzea-interactive-map@1.1.1/dist/map.css">
 <script src="https://code.bdstatic.com/npm/jquery@3.2.1/dist/jquery.min.js"></script>
-<script src="https://code.bdstatic.com/npm/@thewakingsands/eorzea-interactive-map/dist/map.js"></script>
+<script src="https://code.bdstatic.com/npm/@thewakingsands/eorzea-interactive-map@1.1.1/dist/map.js"></script>
 ```
 
 在 DOM 中创建地图容器：
